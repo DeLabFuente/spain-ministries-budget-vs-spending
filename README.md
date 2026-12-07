@@ -8,7 +8,7 @@
 >
 > **Key findings**
 > - From 2017 to late 2026, Spain ran on an **extended (unapproved) budget 59.4 % of the days**.
-> - **Defence** spent **18,806 M€ in 2025** (provisional): **147 % of its initial budget** and almost double 2017, all through in-year budget changes.
+> - **Defence** spent **18,806 M€ in 2025** (provisional): **147 % of its initial budget** and more than double 2017, all through in-year budget changes.
 > - **Defence is the only ministry, with Inclusion, that always spends more than its initial budget** (119.7 % over nine years).
 > - Unspent money is mostly loans and capital contributions (chapter 8) and, since 2023, EU Recovery funds: only **52.6 %** of 2025 Recovery credits were executed.
 > - **Recognised is not paid:** by end-2024, only 25.5 % of what Digital Transformation recognised had been paid.
@@ -16,6 +16,7 @@
 > **Includes:** a 15-page **Power BI report** (amounts in constant 2025 euros), one fact sheet per ministry and a reproducible Python pipeline.
 >
 > *An analysis of budget execution, not an audit.*
+
 ¿Cuánto se presupuesta para cada ministerio, cuánto se gasta de verdad, con qué se paga y en qué se gasta? Este proyecto lo mide para los 22 ministerios con datos públicos, empezando por tres (Defensa, Interior y Agricultura) y añadiendo los demás a una comparativa común.
 
 Es un **análisis de la ejecución presupuestaria con datos públicos**, no una auditoría: no tiene acceso a la contabilidad ni a los expedientes, que es lo que revisan la IGAE y el Tribunal de Cuentas.
@@ -78,7 +79,7 @@ Continúa el proyecto [Gasto de fin de ejercicio en la contratación de Defensa]
 
 Ordenado por gasto agregado de 2024 (Estado más organismos, sin doble cómputo). 2025 es provisional y solo tiene el Estado. La contratación ordinaria son licitaciones sin programas especiales; la de Hacienda incluye las compras centralizadas de toda la AGE. Niveles de contratación del estudio de viabilidad: solo se concluye en el A, y en el B si coinciden dos indicadores. La tabla la escribe `scripts/11_comparativa.py`.
 
-- **Defensa** gasta casi el doble en 2025 (18.806 M€, provisional) que en 2017. En 2024 y 2025 el presupuesto estaba prorrogado, así que todo el aumento de esos años llega por modificaciones: ampliaciones y, en 2025, 3.621 M€ de transferencias. Sus organismos se pagan con la aportación del Estado como empleador al ISFAS (sección 09) y con la venta de inmuebles (INVIED).
+- **Defensa** gasta más del doble en 2025 (18.806 M€, provisional) que en 2017 (8.825 M€). En 2024 y 2025 el presupuesto estaba prorrogado, así que todo el aumento de esos años llega por modificaciones: ampliaciones y, en 2025, 3.621 M€ de transferencias. Sus organismos se pagan con la aportación del Estado como empleador al ISFAS (sección 09) y con la venta de inmuebles (INVIED).
 - **Interior** es casi todo nómina (77-82 %) y se ejecuta muy cerca de lo presupuestado. Los picos vienen de las elecciones. Sus organismos se pagan con tasas y multas (Tráfico, que además devuelve excedentes al Tesoro).
 - **Agricultura** es un ministerio pequeño con un organismo grande: el FEGA gasta entre 2,6 y 11 veces lo que la sección, y lo pagan sobre todo los fondos europeos. En 2023 la sección casi dobla su crédito inicial con 1.142 M€ de créditos extraordinarios, entre ellos 932 M€ al FEGA para ayudas del marco temporal.
 - **Mecanismo de Recuperación:** entre todas las secciones, unos 20.000 M€ de obligaciones al año en 2021-2024 y 18.692 M€ en 2025 (provisional), con casi la mitad de sus créditos sin ejecutar en 2025 (se reconoce el 52,6 %). En Defensa e Interior pesa poco (menos del 2 % de su gasto) y se ejecuta poco (algo más de un tercio). En Agricultura llegó a ser el 31 % del gasto de la sección (2021), dos tercios para regadío.
