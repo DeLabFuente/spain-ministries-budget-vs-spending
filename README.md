@@ -8,7 +8,7 @@
 >
 > **Key findings**
 > - From 2017 to late 2026, Spain ran on an **extended (unapproved) budget 59.4 % of the days**.
-> - **Defence** spent **18,806 M€ in 2025** (provisional): **147 % of its initial budget** and more than double 2017, all through in-year budget changes.
+> - **Defence** spent **18,806 M€ in 2025** (provisional): **147 % of its initial budget**, the excess coming from in-year budget changes, and more than double 2017.
 > - **Defence is the only ministry, with Inclusion, that always spends more than its initial budget** (119.7 % over nine years).
 > - Unspent money is mostly loans and capital contributions (chapter 8) and, since 2023, EU Recovery funds: only **52.6 %** of 2025 Recovery credits were executed.
 > - **Recognised is not paid:** by end-2024, only 25.5 % of what Digital Transformation recognised had been paid.
