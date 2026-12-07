@@ -1,63 +1,147 @@
 control;valor_a;valor_b;diferencia;tolerancia;correcto;nota
+ene 2024 · art. 45 · tabla TOTALES encontrada;1;1;0;0;sí;
+ene 2024 · art. 45 · suma de las aplicaciones de los anexos = TOTALES de la tabla del artículo;398049189,95;398049000;189,95;10000;sí;la tabla da miles de euros y su TOTALES suma importes ya redondeados: hasta 5.000 € de diferencia en 2025 y 10.000 € en 2024 (REGISTRO B35)
+ene 2024 · art. 75 · tabla TOTALES encontrada;1;1;0;0;sí;
+ene 2024 · art. 75 · suma de las aplicaciones de los anexos = TOTALES de la tabla del artículo;0;0;0;10000;sí;la tabla da miles de euros y su TOTALES suma importes ya redondeados: hasta 5.000 € de diferencia en 2025 y 10.000 € en 2024 (REGISTRO B35)
+ene 2024 · aplicaciones de los artículos 45 y 75 leídas (> 300);1;1;0;0;sí;
+feb 2024 · art. 45 · tabla TOTALES encontrada;1;1;0;0;sí;
+feb 2024 · art. 45 · suma de las aplicaciones de los anexos = TOTALES de la tabla del artículo;794547039,90;794547000;39,90;10000;sí;la tabla da miles de euros y su TOTALES suma importes ya redondeados: hasta 5.000 € de diferencia en 2025 y 10.000 € en 2024 (REGISTRO B35)
+feb 2024 · art. 75 · tabla TOTALES encontrada;1;1;0;0;sí;
+feb 2024 · art. 75 · suma de las aplicaciones de los anexos = TOTALES de la tabla del artículo;27880647,49;27880000;647,49;10000;sí;la tabla da miles de euros y su TOTALES suma importes ya redondeados: hasta 5.000 € de diferencia en 2025 y 10.000 € en 2024 (REGISTRO B35)
+feb 2024 · aplicaciones de los artículos 45 y 75 leídas (> 300);1;1;0;0;sí;
+mar 2024 · art. 45 · tabla TOTALES encontrada;1;1;0;0;sí;
+mar 2024 · art. 45 · suma de las aplicaciones de los anexos = TOTALES de la tabla del artículo;1192156911,04;1192157000;-88,96;10000;sí;la tabla da miles de euros y su TOTALES suma importes ya redondeados: hasta 5.000 € de diferencia en 2025 y 10.000 € en 2024 (REGISTRO B35)
+mar 2024 · art. 75 · tabla TOTALES encontrada;1;1;0;0;sí;
+mar 2024 · art. 75 · suma de las aplicaciones de los anexos = TOTALES de la tabla del artículo;27883688,59;27883000;688,59;10000;sí;la tabla da miles de euros y su TOTALES suma importes ya redondeados: hasta 5.000 € de diferencia en 2025 y 10.000 € en 2024 (REGISTRO B35)
+mar 2024 · aplicaciones de los artículos 45 y 75 leídas (> 300);1;1;0;0;sí;
+abr 2024 · art. 45 · tabla TOTALES encontrada;1;1;0;0;sí;
+abr 2024 · art. 45 · suma de las aplicaciones de los anexos = TOTALES de la tabla del artículo;1606670049,76;1606672000;-1950,24;10000;sí;la tabla da miles de euros y su TOTALES suma importes ya redondeados: hasta 5.000 € de diferencia en 2025 y 10.000 € en 2024 (REGISTRO B35)
+abr 2024 · art. 75 · tabla TOTALES encontrada;1;1;0;0;sí;
+abr 2024 · art. 75 · suma de las aplicaciones de los anexos = TOTALES de la tabla del artículo;440400118,64;440400000;118,64;10000;sí;la tabla da miles de euros y su TOTALES suma importes ya redondeados: hasta 5.000 € de diferencia en 2025 y 10.000 € en 2024 (REGISTRO B35)
+abr 2024 · aplicaciones de los artículos 45 y 75 leídas (> 300);1;1;0;0;sí;
+may 2024 · art. 45 · tabla TOTALES encontrada;1;1;0;0;sí;
+may 2024 · art. 45 · suma de las aplicaciones de los anexos = TOTALES de la tabla del artículo;2006732967,25;2006733000;-32,75;10000;sí;la tabla da miles de euros y su TOTALES suma importes ya redondeados: hasta 5.000 € de diferencia en 2025 y 10.000 € en 2024 (REGISTRO B35)
+may 2024 · art. 75 · tabla TOTALES encontrada;1;1;0;0;sí;
+may 2024 · art. 75 · suma de las aplicaciones de los anexos = TOTALES de la tabla del artículo;719194782,69;719196000;-1217,31;10000;sí;la tabla da miles de euros y su TOTALES suma importes ya redondeados: hasta 5.000 € de diferencia en 2025 y 10.000 € en 2024 (REGISTRO B35)
+may 2024 · aplicaciones de los artículos 45 y 75 leídas (> 300);1;1;0;0;sí;
+jun 2024 · art. 45 · tabla TOTALES encontrada;1;1;0;0;sí;
+jun 2024 · art. 45 · suma de las aplicaciones de los anexos = TOTALES de la tabla del artículo;2407739617,37;2407743000;-3382,63;10000;sí;la tabla da miles de euros y su TOTALES suma importes ya redondeados: hasta 5.000 € de diferencia en 2025 y 10.000 € en 2024 (REGISTRO B35)
+jun 2024 · art. 75 · tabla TOTALES encontrada;1;1;0;0;sí;
+jun 2024 · art. 75 · suma de las aplicaciones de los anexos = TOTALES de la tabla del artículo;909047527,18;909048000;-472,82;10000;sí;la tabla da miles de euros y su TOTALES suma importes ya redondeados: hasta 5.000 € de diferencia en 2025 y 10.000 € en 2024 (REGISTRO B35)
+jun 2024 · aplicaciones de los artículos 45 y 75 leídas (> 300);1;1;0;0;sí;
+jul 2024 · art. 45 · tabla TOTALES encontrada;1;1;0;0;sí;
+jul 2024 · art. 45 · suma de las aplicaciones de los anexos = TOTALES de la tabla del artículo;12932471495,80;12932473000;-1504,20;10000;sí;la tabla da miles de euros y su TOTALES suma importes ya redondeados: hasta 5.000 € de diferencia en 2025 y 10.000 € en 2024 (REGISTRO B35)
+jul 2024 · art. 75 · tabla TOTALES encontrada;1;1;0;0;sí;
+jul 2024 · art. 75 · suma de las aplicaciones de los anexos = TOTALES de la tabla del artículo;1068717234,03;1068718000;-765,97;10000;sí;la tabla da miles de euros y su TOTALES suma importes ya redondeados: hasta 5.000 € de diferencia en 2025 y 10.000 € en 2024 (REGISTRO B35)
+jul 2024 · aplicaciones de los artículos 45 y 75 leídas (> 300);1;1;0;0;sí;
+ago 2024 · art. 45 · tabla TOTALES encontrada;1;1;0;0;sí;
+ago 2024 · art. 45 · suma de las aplicaciones de los anexos = TOTALES de la tabla del artículo;13608344141,75;13608347000;-2858,25;10000;sí;la tabla da miles de euros y su TOTALES suma importes ya redondeados: hasta 5.000 € de diferencia en 2025 y 10.000 € en 2024 (REGISTRO B35)
+ago 2024 · art. 75 · tabla TOTALES encontrada;1;1;0;0;sí;
+ago 2024 · art. 75 · suma de las aplicaciones de los anexos = TOTALES de la tabla del artículo;1453443794,70;1453444000;-205,30;10000;sí;la tabla da miles de euros y su TOTALES suma importes ya redondeados: hasta 5.000 € de diferencia en 2025 y 10.000 € en 2024 (REGISTRO B35)
+ago 2024 · aplicaciones de los artículos 45 y 75 leídas (> 300);1;1;0;0;sí;
+sep 2024 · art. 45 · tabla TOTALES encontrada;1;1;0;0;sí;
+sep 2024 · art. 45 · suma de las aplicaciones de los anexos = TOTALES de la tabla del artículo;16517412127,32;16517415000;-2872,68;10000;sí;la tabla da miles de euros y su TOTALES suma importes ya redondeados: hasta 5.000 € de diferencia en 2025 y 10.000 € en 2024 (REGISTRO B35)
+sep 2024 · art. 75 · tabla TOTALES encontrada;1;1;0;0;sí;
+sep 2024 · art. 75 · suma de las aplicaciones de los anexos = TOTALES de la tabla del artículo;1871919740,21;1871918000;1740,21;10000;sí;la tabla da miles de euros y su TOTALES suma importes ya redondeados: hasta 5.000 € de diferencia en 2025 y 10.000 € en 2024 (REGISTRO B35)
+sep 2024 · aplicaciones de los artículos 45 y 75 leídas (> 300);1;1;0;0;sí;
+oct 2024 · art. 45 · tabla TOTALES encontrada;1;1;0;0;sí;
+oct 2024 · art. 45 · suma de las aplicaciones de los anexos = TOTALES de la tabla del artículo;17605936323,72;17605938000;-1676,28;10000;sí;la tabla da miles de euros y su TOTALES suma importes ya redondeados: hasta 5.000 € de diferencia en 2025 y 10.000 € en 2024 (REGISTRO B35)
+oct 2024 · art. 75 · tabla TOTALES encontrada;1;1;0;0;sí;
+oct 2024 · art. 75 · suma de las aplicaciones de los anexos = TOTALES de la tabla del artículo;3170078637,76;3170081000;-2362,24;10000;sí;la tabla da miles de euros y su TOTALES suma importes ya redondeados: hasta 5.000 € de diferencia en 2025 y 10.000 € en 2024 (REGISTRO B35)
+oct 2024 · aplicaciones de los artículos 45 y 75 leídas (> 300);1;1;0;0;sí;
+nov 2024 · art. 45 · tabla TOTALES encontrada;1;1;0;0;sí;
+nov 2024 · art. 45 · suma de las aplicaciones de los anexos = TOTALES de la tabla del artículo;19839906911,63;19839908000;-1088,37;10000;sí;la tabla da miles de euros y su TOTALES suma importes ya redondeados: hasta 5.000 € de diferencia en 2025 y 10.000 € en 2024 (REGISTRO B35)
+nov 2024 · art. 75 · tabla TOTALES encontrada;1;1;0;0;sí;
+nov 2024 · art. 75 · suma de las aplicaciones de los anexos = TOTALES de la tabla del artículo;3702735490,62;3702740000;-4509,38;10000;sí;la tabla da miles de euros y su TOTALES suma importes ya redondeados: hasta 5.000 € de diferencia en 2025 y 10.000 € en 2024 (REGISTRO B35)
+nov 2024 · aplicaciones de los artículos 45 y 75 leídas (> 300);1;1;0;0;sí;
+dic 2024 · art. 45 · tabla TOTALES encontrada;1;1;0;0;sí;
+dic 2024 · art. 45 · suma de las aplicaciones de los anexos = TOTALES de la tabla del artículo;33723351495,20;33723357000;-5504,80;10000;sí;la tabla da miles de euros y su TOTALES suma importes ya redondeados: hasta 5.000 € de diferencia en 2025 y 10.000 € en 2024 (REGISTRO B35)
+dic 2024 · art. 75 · tabla TOTALES encontrada;1;1;0;0;sí;
+dic 2024 · art. 75 · suma de las aplicaciones de los anexos = TOTALES de la tabla del artículo;4528393828,14;4528401000;-7171,86;10000;sí;la tabla da miles de euros y su TOTALES suma importes ya redondeados: hasta 5.000 € de diferencia en 2025 y 10.000 € en 2024 (REGISTRO B35)
+dic 2024 · aplicaciones de los artículos 45 y 75 leídas (> 300);1;1;0;0;sí;
+ene 2024 · art. 45 · ministerios + secciones no ministeriales = suma de las aplicaciones;398049189,95;398049189,95;0,00;2000;sí;"las líneas sin fila en un mes se llevan del mes anterior; la diferencia son líneas que desaparecen de la edición"
+ene 2024 · art. 75 · ministerios + secciones no ministeriales = suma de las aplicaciones;0;0;0;2000;sí;"las líneas sin fila en un mes se llevan del mes anterior; la diferencia son líneas que desaparecen de la edición"
+feb 2024 · art. 45 · ministerios + secciones no ministeriales = suma de las aplicaciones;794547039,90;794547039,90;0,00;2000;sí;"las líneas sin fila en un mes se llevan del mes anterior; la diferencia son líneas que desaparecen de la edición"
+feb 2024 · art. 75 · ministerios + secciones no ministeriales = suma de las aplicaciones;27880647,49;27880647,49;0;2000;sí;"las líneas sin fila en un mes se llevan del mes anterior; la diferencia son líneas que desaparecen de la edición"
+mar 2024 · art. 45 · ministerios + secciones no ministeriales = suma de las aplicaciones;1192156911,04;1192156911,04;0;2000;sí;"las líneas sin fila en un mes se llevan del mes anterior; la diferencia son líneas que desaparecen de la edición"
+mar 2024 · art. 75 · ministerios + secciones no ministeriales = suma de las aplicaciones;27883688,59;27883688,59;0;2000;sí;"las líneas sin fila en un mes se llevan del mes anterior; la diferencia son líneas que desaparecen de la edición"
+abr 2024 · art. 45 · ministerios + secciones no ministeriales = suma de las aplicaciones;1606670049,76;1606670049,76;0,00;2000;sí;"las líneas sin fila en un mes se llevan del mes anterior; la diferencia son líneas que desaparecen de la edición"
+abr 2024 · art. 75 · ministerios + secciones no ministeriales = suma de las aplicaciones;440400118,64;440400118,64;0;2000;sí;"las líneas sin fila en un mes se llevan del mes anterior; la diferencia son líneas que desaparecen de la edición"
+may 2024 · art. 45 · ministerios + secciones no ministeriales = suma de las aplicaciones;2006732967,25;2006732967,25;0;2000;sí;"las líneas sin fila en un mes se llevan del mes anterior; la diferencia son líneas que desaparecen de la edición"
+may 2024 · art. 75 · ministerios + secciones no ministeriales = suma de las aplicaciones;719194782,69;719194782,69;0;2000;sí;"las líneas sin fila en un mes se llevan del mes anterior; la diferencia son líneas que desaparecen de la edición"
+jun 2024 · art. 45 · ministerios + secciones no ministeriales = suma de las aplicaciones;2407739617,37;2407739617,37;0,00;2000;sí;"las líneas sin fila en un mes se llevan del mes anterior; la diferencia son líneas que desaparecen de la edición"
+jun 2024 · art. 75 · ministerios + secciones no ministeriales = suma de las aplicaciones;909047527,18;909047527,18;0,00;2000;sí;"las líneas sin fila en un mes se llevan del mes anterior; la diferencia son líneas que desaparecen de la edición"
+jul 2024 · art. 45 · ministerios + secciones no ministeriales = suma de las aplicaciones;12932471495,80;12932471495,80;0,00;2000;sí;"las líneas sin fila en un mes se llevan del mes anterior; la diferencia son líneas que desaparecen de la edición"
+jul 2024 · art. 75 · ministerios + secciones no ministeriales = suma de las aplicaciones;1068717234,03;1068717234,03;0,00;2000;sí;"las líneas sin fila en un mes se llevan del mes anterior; la diferencia son líneas que desaparecen de la edición"
+ago 2024 · art. 45 · ministerios + secciones no ministeriales = suma de las aplicaciones;13608344141,75;13608344141,75;0;2000;sí;"las líneas sin fila en un mes se llevan del mes anterior; la diferencia son líneas que desaparecen de la edición"
+ago 2024 · art. 75 · ministerios + secciones no ministeriales = suma de las aplicaciones;1453443794,70;1453443794,70;0;2000;sí;"las líneas sin fila en un mes se llevan del mes anterior; la diferencia son líneas que desaparecen de la edición"
+sep 2024 · art. 45 · ministerios + secciones no ministeriales = suma de las aplicaciones;16517412127,32;16517412127,32;0;2000;sí;"las líneas sin fila en un mes se llevan del mes anterior; la diferencia son líneas que desaparecen de la edición"
+sep 2024 · art. 75 · ministerios + secciones no ministeriales = suma de las aplicaciones;1871919740,21;1871919740,21;0;2000;sí;"las líneas sin fila en un mes se llevan del mes anterior; la diferencia son líneas que desaparecen de la edición"
+oct 2024 · art. 45 · ministerios + secciones no ministeriales = suma de las aplicaciones;17605936323,72;17605936323,72;0;2000;sí;"las líneas sin fila en un mes se llevan del mes anterior; la diferencia son líneas que desaparecen de la edición"
+oct 2024 · art. 75 · ministerios + secciones no ministeriales = suma de las aplicaciones;3170078637,76;3170078637,76;-0,00;2000;sí;"las líneas sin fila en un mes se llevan del mes anterior; la diferencia son líneas que desaparecen de la edición"
+nov 2024 · art. 45 · ministerios + secciones no ministeriales = suma de las aplicaciones;19839906911,63;19839906911,63;0;2000;sí;"las líneas sin fila en un mes se llevan del mes anterior; la diferencia son líneas que desaparecen de la edición"
+nov 2024 · art. 75 · ministerios + secciones no ministeriales = suma de las aplicaciones;3702735490,62;3702735490,62;0;2000;sí;"las líneas sin fila en un mes se llevan del mes anterior; la diferencia son líneas que desaparecen de la edición"
+dic 2024 · art. 45 · ministerios + secciones no ministeriales = suma de las aplicaciones;33723351495,20;33723351495,20;0;2000;sí;"las líneas sin fila en un mes se llevan del mes anterior; la diferencia son líneas que desaparecen de la edición"
+dic 2024 · art. 75 · ministerios + secciones no ministeriales = suma de las aplicaciones;4528393828,14;4528393828,14;0;2000;sí;"las líneas sin fila en un mes se llevan del mes anterior; la diferencia son líneas que desaparecen de la edición"
 ene 2025 · art. 45 · tabla TOTALES encontrada;1;1;0;0;sí;
-ene 2025 · art. 45 · suma de las aplicaciones de los anexos = TOTALES de la tabla del artículo;479565903,28;479565000;903,28;5000;sí;la tabla da miles de euros y su TOTALES suma importes ya redondeados: hasta 5.000 € de diferencia
+ene 2025 · art. 45 · suma de las aplicaciones de los anexos = TOTALES de la tabla del artículo;479565903,28;479565000;903,28;5000;sí;la tabla da miles de euros y su TOTALES suma importes ya redondeados: hasta 5.000 € de diferencia en 2025 y 10.000 € en 2024 (REGISTRO B35)
 ene 2025 · art. 75 · tabla TOTALES encontrada;1;1;0;0;sí;
-ene 2025 · art. 75 · suma de las aplicaciones de los anexos = TOTALES de la tabla del artículo;0;0;0;5000;sí;la tabla da miles de euros y su TOTALES suma importes ya redondeados: hasta 5.000 € de diferencia
+ene 2025 · art. 75 · suma de las aplicaciones de los anexos = TOTALES de la tabla del artículo;0;0;0;5000;sí;la tabla da miles de euros y su TOTALES suma importes ya redondeados: hasta 5.000 € de diferencia en 2025 y 10.000 € en 2024 (REGISTRO B35)
 ene 2025 · aplicaciones de los artículos 45 y 75 leídas (> 300);1;1;0;0;sí;
 feb 2025 · art. 45 · tabla TOTALES encontrada;1;1;0;0;sí;
-feb 2025 · art. 45 · suma de las aplicaciones de los anexos = TOTALES de la tabla del artículo;905963978,74;905964000;-21,26;5000;sí;la tabla da miles de euros y su TOTALES suma importes ya redondeados: hasta 5.000 € de diferencia
+feb 2025 · art. 45 · suma de las aplicaciones de los anexos = TOTALES de la tabla del artículo;905963978,74;905964000;-21,26;5000;sí;la tabla da miles de euros y su TOTALES suma importes ya redondeados: hasta 5.000 € de diferencia en 2025 y 10.000 € en 2024 (REGISTRO B35)
 feb 2025 · art. 75 · tabla TOTALES encontrada;1;1;0;0;sí;
-feb 2025 · art. 75 · suma de las aplicaciones de los anexos = TOTALES de la tabla del artículo;24154744,98;24155000;-255,02;5000;sí;la tabla da miles de euros y su TOTALES suma importes ya redondeados: hasta 5.000 € de diferencia
+feb 2025 · art. 75 · suma de las aplicaciones de los anexos = TOTALES de la tabla del artículo;24154744,98;24155000;-255,02;5000;sí;la tabla da miles de euros y su TOTALES suma importes ya redondeados: hasta 5.000 € de diferencia en 2025 y 10.000 € en 2024 (REGISTRO B35)
 feb 2025 · aplicaciones de los artículos 45 y 75 leídas (> 300);1;1;0;0;sí;
 mar 2025 · art. 45 · tabla TOTALES encontrada;1;1;0;0;sí;
-mar 2025 · art. 45 · suma de las aplicaciones de los anexos = TOTALES de la tabla del artículo;1348321475,87;1348324000;-2524,13;5000;sí;la tabla da miles de euros y su TOTALES suma importes ya redondeados: hasta 5.000 € de diferencia
+mar 2025 · art. 45 · suma de las aplicaciones de los anexos = TOTALES de la tabla del artículo;1348321475,87;1348324000;-2524,13;5000;sí;la tabla da miles de euros y su TOTALES suma importes ya redondeados: hasta 5.000 € de diferencia en 2025 y 10.000 € en 2024 (REGISTRO B35)
 mar 2025 · art. 75 · tabla TOTALES encontrada;1;1;0;0;sí;
-mar 2025 · art. 75 · suma de las aplicaciones de los anexos = TOTALES de la tabla del artículo;29919787,59;29920000;-212,41;5000;sí;la tabla da miles de euros y su TOTALES suma importes ya redondeados: hasta 5.000 € de diferencia
+mar 2025 · art. 75 · suma de las aplicaciones de los anexos = TOTALES de la tabla del artículo;29919787,59;29920000;-212,41;5000;sí;la tabla da miles de euros y su TOTALES suma importes ya redondeados: hasta 5.000 € de diferencia en 2025 y 10.000 € en 2024 (REGISTRO B35)
 mar 2025 · aplicaciones de los artículos 45 y 75 leídas (> 300);1;1;0;0;sí;
 abr 2025 · art. 45 · tabla TOTALES encontrada;1;1;0;0;sí;
-abr 2025 · art. 45 · suma de las aplicaciones de los anexos = TOTALES de la tabla del artículo;1826266437,74;1826267000;-562,26;5000;sí;la tabla da miles de euros y su TOTALES suma importes ya redondeados: hasta 5.000 € de diferencia
+abr 2025 · art. 45 · suma de las aplicaciones de los anexos = TOTALES de la tabla del artículo;1826266437,74;1826267000;-562,26;5000;sí;la tabla da miles de euros y su TOTALES suma importes ya redondeados: hasta 5.000 € de diferencia en 2025 y 10.000 € en 2024 (REGISTRO B35)
 abr 2025 · art. 75 · tabla TOTALES encontrada;1;1;0;0;sí;
-abr 2025 · art. 75 · suma de las aplicaciones de los anexos = TOTALES de la tabla del artículo;449830811,69;449831000;-188,31;5000;sí;la tabla da miles de euros y su TOTALES suma importes ya redondeados: hasta 5.000 € de diferencia
+abr 2025 · art. 75 · suma de las aplicaciones de los anexos = TOTALES de la tabla del artículo;449830811,69;449831000;-188,31;5000;sí;la tabla da miles de euros y su TOTALES suma importes ya redondeados: hasta 5.000 € de diferencia en 2025 y 10.000 € en 2024 (REGISTRO B35)
 abr 2025 · aplicaciones de los artículos 45 y 75 leídas (> 300);1;1;0;0;sí;
 may 2025 · art. 45 · tabla TOTALES encontrada;1;1;0;0;sí;
-may 2025 · art. 45 · suma de las aplicaciones de los anexos = TOTALES de la tabla del artículo;2258310054,20;2258309000;1054,20;5000;sí;la tabla da miles de euros y su TOTALES suma importes ya redondeados: hasta 5.000 € de diferencia
+may 2025 · art. 45 · suma de las aplicaciones de los anexos = TOTALES de la tabla del artículo;2258310054,20;2258309000;1054,20;5000;sí;la tabla da miles de euros y su TOTALES suma importes ya redondeados: hasta 5.000 € de diferencia en 2025 y 10.000 € en 2024 (REGISTRO B35)
 may 2025 · art. 75 · tabla TOTALES encontrada;1;1;0;0;sí;
-may 2025 · art. 75 · suma de las aplicaciones de los anexos = TOTALES de la tabla del artículo;684003661,77;684004000;-338,23;5000;sí;la tabla da miles de euros y su TOTALES suma importes ya redondeados: hasta 5.000 € de diferencia
+may 2025 · art. 75 · suma de las aplicaciones de los anexos = TOTALES de la tabla del artículo;684003661,77;684004000;-338,23;5000;sí;la tabla da miles de euros y su TOTALES suma importes ya redondeados: hasta 5.000 € de diferencia en 2025 y 10.000 € en 2024 (REGISTRO B35)
 may 2025 · aplicaciones de los artículos 45 y 75 leídas (> 300);1;1;0;0;sí;
 jun 2025 · art. 45 · tabla TOTALES encontrada;1;1;0;0;sí;
-jun 2025 · art. 45 · suma de las aplicaciones de los anexos = TOTALES de la tabla del artículo;2835241676,31;2835241000;676,31;5000;sí;la tabla da miles de euros y su TOTALES suma importes ya redondeados: hasta 5.000 € de diferencia
+jun 2025 · art. 45 · suma de las aplicaciones de los anexos = TOTALES de la tabla del artículo;2835241676,31;2835241000;676,31;5000;sí;la tabla da miles de euros y su TOTALES suma importes ya redondeados: hasta 5.000 € de diferencia en 2025 y 10.000 € en 2024 (REGISTRO B35)
 jun 2025 · art. 75 · tabla TOTALES encontrada;1;1;0;0;sí;
-jun 2025 · art. 75 · suma de las aplicaciones de los anexos = TOTALES de la tabla del artículo;722849485,47;722851000;-1514,53;5000;sí;la tabla da miles de euros y su TOTALES suma importes ya redondeados: hasta 5.000 € de diferencia
+jun 2025 · art. 75 · suma de las aplicaciones de los anexos = TOTALES de la tabla del artículo;722849485,47;722851000;-1514,53;5000;sí;la tabla da miles de euros y su TOTALES suma importes ya redondeados: hasta 5.000 € de diferencia en 2025 y 10.000 € en 2024 (REGISTRO B35)
 jun 2025 · aplicaciones de los artículos 45 y 75 leídas (> 300);1;1;0;0;sí;
 jul 2025 · art. 45 · tabla TOTALES encontrada;1;1;0;0;sí;
-jul 2025 · art. 45 · suma de las aplicaciones de los anexos = TOTALES de la tabla del artículo;12693367828,48;12693369000;-1171,52;5000;sí;la tabla da miles de euros y su TOTALES suma importes ya redondeados: hasta 5.000 € de diferencia
+jul 2025 · art. 45 · suma de las aplicaciones de los anexos = TOTALES de la tabla del artículo;12693367828,48;12693369000;-1171,52;5000;sí;la tabla da miles de euros y su TOTALES suma importes ya redondeados: hasta 5.000 € de diferencia en 2025 y 10.000 € en 2024 (REGISTRO B35)
 jul 2025 · art. 75 · tabla TOTALES encontrada;1;1;0;0;sí;
-jul 2025 · art. 75 · suma de las aplicaciones de los anexos = TOTALES de la tabla del artículo;880601494,93;880603000;-1505,07;5000;sí;la tabla da miles de euros y su TOTALES suma importes ya redondeados: hasta 5.000 € de diferencia
+jul 2025 · art. 75 · suma de las aplicaciones de los anexos = TOTALES de la tabla del artículo;880601494,93;880603000;-1505,07;5000;sí;la tabla da miles de euros y su TOTALES suma importes ya redondeados: hasta 5.000 € de diferencia en 2025 y 10.000 € en 2024 (REGISTRO B35)
 jul 2025 · aplicaciones de los artículos 45 y 75 leídas (> 300);1;1;0;0;sí;
 ago 2025 · art. 45 · tabla TOTALES encontrada;1;1;0;0;sí;
-ago 2025 · art. 45 · suma de las aplicaciones de los anexos = TOTALES de la tabla del artículo;13104063549,36;13104065000;-1450,64;5000;sí;la tabla da miles de euros y su TOTALES suma importes ya redondeados: hasta 5.000 € de diferencia
+ago 2025 · art. 45 · suma de las aplicaciones de los anexos = TOTALES de la tabla del artículo;13104063549,36;13104065000;-1450,64;5000;sí;la tabla da miles de euros y su TOTALES suma importes ya redondeados: hasta 5.000 € de diferencia en 2025 y 10.000 € en 2024 (REGISTRO B35)
 ago 2025 · art. 75 · tabla TOTALES encontrada;1;1;0;0;sí;
-ago 2025 · art. 75 · suma de las aplicaciones de los anexos = TOTALES de la tabla del artículo;1029319089,07;1029320000;-910,93;5000;sí;la tabla da miles de euros y su TOTALES suma importes ya redondeados: hasta 5.000 € de diferencia
+ago 2025 · art. 75 · suma de las aplicaciones de los anexos = TOTALES de la tabla del artículo;1029319089,07;1029320000;-910,93;5000;sí;la tabla da miles de euros y su TOTALES suma importes ya redondeados: hasta 5.000 € de diferencia en 2025 y 10.000 € en 2024 (REGISTRO B35)
 ago 2025 · aplicaciones de los artículos 45 y 75 leídas (> 300);1;1;0;0;sí;
 sep 2025 · art. 45 · tabla TOTALES encontrada;1;1;0;0;sí;
-sep 2025 · art. 45 · suma de las aplicaciones de los anexos = TOTALES de la tabla del artículo;14288321471,30;14288324000;-2528,70;5000;sí;la tabla da miles de euros y su TOTALES suma importes ya redondeados: hasta 5.000 € de diferencia
+sep 2025 · art. 45 · suma de las aplicaciones de los anexos = TOTALES de la tabla del artículo;14288321471,30;14288324000;-2528,70;5000;sí;la tabla da miles de euros y su TOTALES suma importes ya redondeados: hasta 5.000 € de diferencia en 2025 y 10.000 € en 2024 (REGISTRO B35)
 sep 2025 · art. 75 · tabla TOTALES encontrada;1;1;0;0;sí;
-sep 2025 · art. 75 · suma de las aplicaciones de los anexos = TOTALES de la tabla del artículo;1067854257,86;1067856000;-1742,14;5000;sí;la tabla da miles de euros y su TOTALES suma importes ya redondeados: hasta 5.000 € de diferencia
+sep 2025 · art. 75 · suma de las aplicaciones de los anexos = TOTALES de la tabla del artículo;1067854257,86;1067856000;-1742,14;5000;sí;la tabla da miles de euros y su TOTALES suma importes ya redondeados: hasta 5.000 € de diferencia en 2025 y 10.000 € en 2024 (REGISTRO B35)
 sep 2025 · aplicaciones de los artículos 45 y 75 leídas (> 300);1;1;0;0;sí;
 oct 2025 · art. 45 · tabla TOTALES encontrada;1;1;0;0;sí;
-oct 2025 · art. 45 · suma de las aplicaciones de los anexos = TOTALES de la tabla del artículo;15206104535,34;15206108000;-3464,66;5000;sí;la tabla da miles de euros y su TOTALES suma importes ya redondeados: hasta 5.000 € de diferencia
+oct 2025 · art. 45 · suma de las aplicaciones de los anexos = TOTALES de la tabla del artículo;15206104535,34;15206108000;-3464,66;5000;sí;la tabla da miles de euros y su TOTALES suma importes ya redondeados: hasta 5.000 € de diferencia en 2025 y 10.000 € en 2024 (REGISTRO B35)
 oct 2025 · art. 75 · tabla TOTALES encontrada;1;1;0;0;sí;
-oct 2025 · art. 75 · suma de las aplicaciones de los anexos = TOTALES de la tabla del artículo;1474556164,21;1474556000;164,21;5000;sí;la tabla da miles de euros y su TOTALES suma importes ya redondeados: hasta 5.000 € de diferencia
+oct 2025 · art. 75 · suma de las aplicaciones de los anexos = TOTALES de la tabla del artículo;1474556164,21;1474556000;164,21;5000;sí;la tabla da miles de euros y su TOTALES suma importes ya redondeados: hasta 5.000 € de diferencia en 2025 y 10.000 € en 2024 (REGISTRO B35)
 oct 2025 · aplicaciones de los artículos 45 y 75 leídas (> 300);1;1;0;0;sí;
 nov 2025 · art. 45 · tabla TOTALES encontrada;1;1;0;0;sí;
-nov 2025 · art. 45 · suma de las aplicaciones de los anexos = TOTALES de la tabla del artículo;17560163957,09;17560167000;-3042,91;5000;sí;la tabla da miles de euros y su TOTALES suma importes ya redondeados: hasta 5.000 € de diferencia
+nov 2025 · art. 45 · suma de las aplicaciones de los anexos = TOTALES de la tabla del artículo;17560163957,09;17560167000;-3042,91;5000;sí;la tabla da miles de euros y su TOTALES suma importes ya redondeados: hasta 5.000 € de diferencia en 2025 y 10.000 € en 2024 (REGISTRO B35)
 nov 2025 · art. 75 · tabla TOTALES encontrada;1;1;0;0;sí;
-nov 2025 · art. 75 · suma de las aplicaciones de los anexos = TOTALES de la tabla del artículo;1915673115,44;1915676000;-2884,56;5000;sí;la tabla da miles de euros y su TOTALES suma importes ya redondeados: hasta 5.000 € de diferencia
+nov 2025 · art. 75 · suma de las aplicaciones de los anexos = TOTALES de la tabla del artículo;1915673115,44;1915676000;-2884,56;5000;sí;la tabla da miles de euros y su TOTALES suma importes ya redondeados: hasta 5.000 € de diferencia en 2025 y 10.000 € en 2024 (REGISTRO B35)
 nov 2025 · aplicaciones de los artículos 45 y 75 leídas (> 300);1;1;0;0;sí;
 dic 2025 · art. 45 · tabla TOTALES encontrada;1;1;0;0;sí;
-dic 2025 · art. 45 · suma de las aplicaciones de los anexos = TOTALES de la tabla del artículo;33287994988,87;33287997000;-2011,13;5000;sí;la tabla da miles de euros y su TOTALES suma importes ya redondeados: hasta 5.000 € de diferencia
+dic 2025 · art. 45 · suma de las aplicaciones de los anexos = TOTALES de la tabla del artículo;33287994988,87;33287997000;-2011,13;5000;sí;la tabla da miles de euros y su TOTALES suma importes ya redondeados: hasta 5.000 € de diferencia en 2025 y 10.000 € en 2024 (REGISTRO B35)
 dic 2025 · art. 75 · tabla TOTALES encontrada;1;1;0;0;sí;
-dic 2025 · art. 75 · suma de las aplicaciones de los anexos = TOTALES de la tabla del artículo;2881171705,51;2881173000;-1294,49;5000;sí;la tabla da miles de euros y su TOTALES suma importes ya redondeados: hasta 5.000 € de diferencia
+dic 2025 · art. 75 · suma de las aplicaciones de los anexos = TOTALES de la tabla del artículo;2881171705,51;2881173000;-1294,49;5000;sí;la tabla da miles de euros y su TOTALES suma importes ya redondeados: hasta 5.000 € de diferencia en 2025 y 10.000 € en 2024 (REGISTRO B35)
 dic 2025 · aplicaciones de los artículos 45 y 75 leídas (> 300);1;1;0;0;sí;
 ene 2025 · art. 45 · ministerios + secciones no ministeriales = suma de las aplicaciones;479565903,28;479565903,28;0,00;2000;sí;"las líneas sin fila en un mes se llevan del mes anterior; la diferencia son líneas que desaparecen de la edición"
 ene 2025 · art. 75 · ministerios + secciones no ministeriales = suma de las aplicaciones;0;0;0;2000;sí;"las líneas sin fila en un mes se llevan del mes anterior; la diferencia son líneas que desaparecen de la edición"
@@ -83,100 +167,223 @@ nov 2025 · art. 45 · ministerios + secciones no ministeriales = suma de las ap
 nov 2025 · art. 75 · ministerios + secciones no ministeriales = suma de las aplicaciones;1915673115,44;1915673115,44;0;2000;sí;"las líneas sin fila en un mes se llevan del mes anterior; la diferencia son líneas que desaparecen de la edición"
 dic 2025 · art. 45 · ministerios + secciones no ministeriales = suma de las aplicaciones;33287994988,87;33287994988,87;0;2000;sí;"las líneas sin fila en un mes se llevan del mes anterior; la diferencia son líneas que desaparecen de la edición"
 dic 2025 · art. 75 · ministerios + secciones no ministeriales = suma de las aplicaciones;2881171705,51;2881171705,51;-0,00;2000;sí;"las líneas sin fila en un mes se llevan del mes anterior; la diferencia son líneas que desaparecen de la edición"
-2025 · art. 45 · ene · acumulado no baja respecto al mes anterior (tolerancia 1 M€);0;0;0;1000000;sí;
-2024 · art. 45 · ene · acumulado no baja respecto al mes anterior (tolerancia 1 M€);0;0;0;1000000;sí;
-2025 · art. 45 · feb · acumulado no baja respecto al mes anterior (tolerancia 1 M€);0;0;0;1000000;sí;
-2024 · art. 45 · feb · acumulado no baja respecto al mes anterior (tolerancia 1 M€);0;0;0;1000000;sí;
-2025 · art. 45 · mar · acumulado no baja respecto al mes anterior (tolerancia 1 M€);0;0;0;1000000;sí;
-2024 · art. 45 · mar · acumulado no baja respecto al mes anterior (tolerancia 1 M€);0;0;0;1000000;sí;
-2025 · art. 45 · abr · acumulado no baja respecto al mes anterior (tolerancia 1 M€);0;0;0;1000000;sí;
-2024 · art. 45 · abr · acumulado no baja respecto al mes anterior (tolerancia 1 M€);0;0;0;1000000;sí;
-2025 · art. 45 · may · acumulado no baja respecto al mes anterior (tolerancia 1 M€);0;0;0;1000000;sí;
-2024 · art. 45 · may · acumulado no baja respecto al mes anterior (tolerancia 1 M€);0;0;0;1000000;sí;
-2025 · art. 45 · jun · acumulado no baja respecto al mes anterior (tolerancia 1 M€);0;0;0;1000000;sí;
-2024 · art. 45 · jun · acumulado no baja respecto al mes anterior (tolerancia 1 M€);0;0;0;1000000;sí;
-2025 · art. 45 · jul · acumulado no baja respecto al mes anterior (tolerancia 1 M€);0;0;0;1000000;sí;
-2024 · art. 45 · jul · acumulado no baja respecto al mes anterior (tolerancia 1 M€);0;0;0;1000000;sí;
-2025 · art. 45 · ago · acumulado no baja respecto al mes anterior (tolerancia 1 M€);0;0;0;1000000;sí;
-2024 · art. 45 · ago · acumulado no baja respecto al mes anterior (tolerancia 1 M€);0;0;0;1000000;sí;
-2025 · art. 45 · sep · acumulado no baja respecto al mes anterior (tolerancia 1 M€);0;0;0;1000000;sí;
-2024 · art. 45 · sep · acumulado no baja respecto al mes anterior (tolerancia 1 M€);0;0;0;1000000;sí;
-2025 · art. 45 · oct · acumulado no baja respecto al mes anterior (tolerancia 1 M€);0;0;0;1000000;sí;
-2024 · art. 45 · oct · acumulado no baja respecto al mes anterior (tolerancia 1 M€);0;0;0;1000000;sí;
-2025 · art. 45 · nov · acumulado no baja respecto al mes anterior (tolerancia 1 M€);0;0;0;1000000;sí;
-2024 · art. 45 · nov · acumulado no baja respecto al mes anterior (tolerancia 1 M€);0;0;0;1000000;sí;
-2025 · art. 45 · dic · acumulado no baja respecto al mes anterior (tolerancia 1 M€);0;0;0;1000000;sí;
-2024 · art. 45 · dic · acumulado no baja respecto al mes anterior (tolerancia 1 M€);0;0;0;1000000;sí;
-2025 · art. 75 · ene · acumulado no baja respecto al mes anterior (tolerancia 1 M€);0;0;0;1000000;sí;
-2024 · art. 75 · ene · acumulado no baja respecto al mes anterior (tolerancia 1 M€);0;0;0;1000000;sí;
-2025 · art. 75 · feb · acumulado no baja respecto al mes anterior (tolerancia 1 M€);0;0;0;1000000;sí;
-2024 · art. 75 · feb · acumulado no baja respecto al mes anterior (tolerancia 1 M€);0;0;0;1000000;sí;
-2025 · art. 75 · mar · acumulado no baja respecto al mes anterior (tolerancia 1 M€);0;0;0;1000000;sí;
-2024 · art. 75 · mar · acumulado no baja respecto al mes anterior (tolerancia 1 M€);0;0;0;1000000;sí;
-2025 · art. 75 · abr · acumulado no baja respecto al mes anterior (tolerancia 1 M€);0;0;0;1000000;sí;
-2024 · art. 75 · abr · acumulado no baja respecto al mes anterior (tolerancia 1 M€);0;0;0;1000000;sí;
-2025 · art. 75 · may · acumulado no baja respecto al mes anterior (tolerancia 1 M€);0;0;0;1000000;sí;
-2024 · art. 75 · may · acumulado no baja respecto al mes anterior (tolerancia 1 M€);0;0;0;1000000;sí;
-2025 · art. 75 · jun · acumulado no baja respecto al mes anterior (tolerancia 1 M€);0;0;0;1000000;sí;
-2024 · art. 75 · jun · acumulado no baja respecto al mes anterior (tolerancia 1 M€);0;0;0;1000000;sí;
-2025 · art. 75 · jul · acumulado no baja respecto al mes anterior (tolerancia 1 M€);0;0;0;1000000;sí;
-2024 · art. 75 · jul · acumulado no baja respecto al mes anterior (tolerancia 1 M€);0;0;0;1000000;sí;
-2025 · art. 75 · ago · acumulado no baja respecto al mes anterior (tolerancia 1 M€);0;0;0;1000000;sí;
-2024 · art. 75 · ago · acumulado no baja respecto al mes anterior (tolerancia 1 M€);0;0;0;1000000;sí;
-2025 · art. 75 · sep · acumulado no baja respecto al mes anterior (tolerancia 1 M€);0;0;0;1000000;sí;
-2024 · art. 75 · sep · acumulado no baja respecto al mes anterior (tolerancia 1 M€);0;0;0;1000000;sí;
-2025 · art. 75 · oct · acumulado no baja respecto al mes anterior (tolerancia 1 M€);0;0;0;1000000;sí;
-2024 · art. 75 · oct · acumulado no baja respecto al mes anterior (tolerancia 1 M€);0;0;0;1000000;sí;
-2025 · art. 75 · nov · acumulado no baja respecto al mes anterior (tolerancia 1 M€);0;0;0;1000000;sí;
-2024 · art. 75 · nov · acumulado no baja respecto al mes anterior (tolerancia 1 M€);0;0;0;1000000;sí;
-2025 · art. 75 · dic · acumulado no baja respecto al mes anterior (tolerancia 1 M€);0;0;0;1000000;sí;
-2024 · art. 75 · dic · acumulado no baja respecto al mes anterior (tolerancia 1 M€);0;0;0;1000000;sí;
-líneas: suma de obligaciones de diciembre = suma de los grupos (45+75);36169166694,38;36169166694,38;0;2000;sí;
+"2024 · art. 45 · ene · acumulado no baja respecto al mes anterior (tolerancia 1 M€; edición de 2024)";0;0;0;1000000;sí;
+"2023 · art. 45 · ene · acumulado no baja respecto al mes anterior (tolerancia 1 M€; edición de 2024)";0;0;0;1000000;sí;
+"2024 · art. 45 · feb · acumulado no baja respecto al mes anterior (tolerancia 1 M€; edición de 2024)";0;0;0;1000000;sí;
+"2023 · art. 45 · feb · acumulado no baja respecto al mes anterior (tolerancia 1 M€; edición de 2024)";0;0;0;1000000;sí;
+"2024 · art. 45 · mar · acumulado no baja respecto al mes anterior (tolerancia 1 M€; edición de 2024)";0;0;0;1000000;sí;
+"2023 · art. 45 · mar · acumulado no baja respecto al mes anterior (tolerancia 1 M€; edición de 2024)";0;0;0;1000000;sí;
+"2024 · art. 45 · abr · acumulado no baja respecto al mes anterior (tolerancia 1 M€; edición de 2024)";0;0;0;1000000;sí;
+"2023 · art. 45 · abr · acumulado no baja respecto al mes anterior (tolerancia 1 M€; edición de 2024)";0;0;0;1000000;sí;
+"2024 · art. 45 · may · acumulado no baja respecto al mes anterior (tolerancia 1 M€; edición de 2024)";0;0;0;1000000;sí;
+"2023 · art. 45 · may · acumulado no baja respecto al mes anterior (tolerancia 1 M€; edición de 2024)";0;0;0;1000000;sí;
+"2024 · art. 45 · jun · acumulado no baja respecto al mes anterior (tolerancia 1 M€; edición de 2024)";0;0;0;1000000;sí;
+"2023 · art. 45 · jun · acumulado no baja respecto al mes anterior (tolerancia 1 M€; edición de 2024)";0;0;0;1000000;sí;
+"2024 · art. 45 · jul · acumulado no baja respecto al mes anterior (tolerancia 1 M€; edición de 2024)";0;0;0;1000000;sí;
+"2023 · art. 45 · jul · acumulado no baja respecto al mes anterior (tolerancia 1 M€; edición de 2024)";0;0;0;1000000;sí;
+"2024 · art. 45 · ago · acumulado no baja respecto al mes anterior (tolerancia 1 M€; edición de 2024)";0;0;0;1000000;sí;
+"2023 · art. 45 · ago · acumulado no baja respecto al mes anterior (tolerancia 1 M€; edición de 2024)";0;0;0;1000000;sí;
+"2024 · art. 45 · sep · acumulado no baja respecto al mes anterior (tolerancia 1 M€; edición de 2024)";0;0;0;1000000;sí;
+"2023 · art. 45 · sep · acumulado no baja respecto al mes anterior (tolerancia 1 M€; edición de 2024)";0;0;0;1000000;sí;
+"2024 · art. 45 · oct · acumulado no baja respecto al mes anterior (tolerancia 1 M€; edición de 2024)";0;0;0;1000000;sí;
+"2023 · art. 45 · oct · acumulado no baja respecto al mes anterior (tolerancia 1 M€; edición de 2024)";0;0;0;1000000;sí;
+"2024 · art. 45 · nov · acumulado no baja respecto al mes anterior (tolerancia 1 M€; edición de 2024)";0;0;0;1000000;sí;
+"2023 · art. 45 · nov · acumulado no baja respecto al mes anterior (tolerancia 1 M€; edición de 2024)";0;0;0;1000000;sí;
+"2024 · art. 45 · dic · acumulado no baja respecto al mes anterior (tolerancia 1 M€; edición de 2024)";0;0;0;1000000;sí;
+"2023 · art. 45 · dic · acumulado no baja respecto al mes anterior (tolerancia 1 M€; edición de 2024)";0;0;0;1000000;sí;
+"2024 · art. 75 · ene · acumulado no baja respecto al mes anterior (tolerancia 1 M€; edición de 2024)";0;0;0;1000000;sí;
+"2023 · art. 75 · ene · acumulado no baja respecto al mes anterior (tolerancia 1 M€; edición de 2024)";0;0;0;1000000;sí;
+"2024 · art. 75 · feb · acumulado no baja respecto al mes anterior (tolerancia 1 M€; edición de 2024)";0;0;0;1000000;sí;
+"2023 · art. 75 · feb · acumulado no baja respecto al mes anterior (tolerancia 1 M€; edición de 2024)";0;0;0;1000000;sí;
+"2024 · art. 75 · mar · acumulado no baja respecto al mes anterior (tolerancia 1 M€; edición de 2024)";0;0;0;1000000;sí;
+"2023 · art. 75 · mar · acumulado no baja respecto al mes anterior (tolerancia 1 M€; edición de 2024)";0;0;0;1000000;sí;
+"2024 · art. 75 · abr · acumulado no baja respecto al mes anterior (tolerancia 1 M€; edición de 2024)";0;0;0;1000000;sí;
+"2023 · art. 75 · abr · acumulado no baja respecto al mes anterior (tolerancia 1 M€; edición de 2024)";0;0;0;1000000;sí;
+"2024 · art. 75 · may · acumulado no baja respecto al mes anterior (tolerancia 1 M€; edición de 2024)";0;0;0;1000000;sí;
+"2023 · art. 75 · may · acumulado no baja respecto al mes anterior (tolerancia 1 M€; edición de 2024)";0;0;0;1000000;sí;
+"2024 · art. 75 · jun · acumulado no baja respecto al mes anterior (tolerancia 1 M€; edición de 2024)";0;0;0;1000000;sí;
+"2023 · art. 75 · jun · acumulado no baja respecto al mes anterior (tolerancia 1 M€; edición de 2024)";0;0;0;1000000;sí;
+"2024 · art. 75 · jul · acumulado no baja respecto al mes anterior (tolerancia 1 M€; edición de 2024)";0;0;0;1000000;sí;
+"2023 · art. 75 · jul · acumulado no baja respecto al mes anterior (tolerancia 1 M€; edición de 2024)";0;0;0;1000000;sí;
+"2024 · art. 75 · ago · acumulado no baja respecto al mes anterior (tolerancia 1 M€; edición de 2024)";0;0;0;1000000;sí;
+"2023 · art. 75 · ago · acumulado no baja respecto al mes anterior (tolerancia 1 M€; edición de 2024)";0;0;0;1000000;sí;
+"2024 · art. 75 · sep · acumulado no baja respecto al mes anterior (tolerancia 1 M€; edición de 2024)";0;0;0;1000000;sí;
+"2023 · art. 75 · sep · acumulado no baja respecto al mes anterior (tolerancia 1 M€; edición de 2024)";0;0;0;1000000;sí;
+"2024 · art. 75 · oct · acumulado no baja respecto al mes anterior (tolerancia 1 M€; edición de 2024)";0;0;0;1000000;sí;
+"2023 · art. 75 · oct · acumulado no baja respecto al mes anterior (tolerancia 1 M€; edición de 2024)";0;0;0;1000000;sí;
+"2024 · art. 75 · nov · acumulado no baja respecto al mes anterior (tolerancia 1 M€; edición de 2024)";0;0;0;1000000;sí;
+"2023 · art. 75 · nov · acumulado no baja respecto al mes anterior (tolerancia 1 M€; edición de 2024)";0;0;0;1000000;sí;
+"2024 · art. 75 · dic · acumulado no baja respecto al mes anterior (tolerancia 1 M€; edición de 2024)";0;0;0;1000000;sí;
+"2023 · art. 75 · dic · acumulado no baja respecto al mes anterior (tolerancia 1 M€; edición de 2024)";0;0;0;1000000;sí;
+"2025 · art. 45 · ene · acumulado no baja respecto al mes anterior (tolerancia 1 M€; edición de 2025)";0;0;0;1000000;sí;
+"2024 · art. 45 · ene · acumulado no baja respecto al mes anterior (tolerancia 1 M€; edición de 2025)";0;0;0;1000000;sí;
+"2025 · art. 45 · feb · acumulado no baja respecto al mes anterior (tolerancia 1 M€; edición de 2025)";0;0;0;1000000;sí;
+"2024 · art. 45 · feb · acumulado no baja respecto al mes anterior (tolerancia 1 M€; edición de 2025)";0;0;0;1000000;sí;
+"2025 · art. 45 · mar · acumulado no baja respecto al mes anterior (tolerancia 1 M€; edición de 2025)";0;0;0;1000000;sí;
+"2024 · art. 45 · mar · acumulado no baja respecto al mes anterior (tolerancia 1 M€; edición de 2025)";0;0;0;1000000;sí;
+"2025 · art. 45 · abr · acumulado no baja respecto al mes anterior (tolerancia 1 M€; edición de 2025)";0;0;0;1000000;sí;
+"2024 · art. 45 · abr · acumulado no baja respecto al mes anterior (tolerancia 1 M€; edición de 2025)";0;0;0;1000000;sí;
+"2025 · art. 45 · may · acumulado no baja respecto al mes anterior (tolerancia 1 M€; edición de 2025)";0;0;0;1000000;sí;
+"2024 · art. 45 · may · acumulado no baja respecto al mes anterior (tolerancia 1 M€; edición de 2025)";0;0;0;1000000;sí;
+"2025 · art. 45 · jun · acumulado no baja respecto al mes anterior (tolerancia 1 M€; edición de 2025)";0;0;0;1000000;sí;
+"2024 · art. 45 · jun · acumulado no baja respecto al mes anterior (tolerancia 1 M€; edición de 2025)";0;0;0;1000000;sí;
+"2025 · art. 45 · jul · acumulado no baja respecto al mes anterior (tolerancia 1 M€; edición de 2025)";0;0;0;1000000;sí;
+"2024 · art. 45 · jul · acumulado no baja respecto al mes anterior (tolerancia 1 M€; edición de 2025)";0;0;0;1000000;sí;
+"2025 · art. 45 · ago · acumulado no baja respecto al mes anterior (tolerancia 1 M€; edición de 2025)";0;0;0;1000000;sí;
+"2024 · art. 45 · ago · acumulado no baja respecto al mes anterior (tolerancia 1 M€; edición de 2025)";0;0;0;1000000;sí;
+"2025 · art. 45 · sep · acumulado no baja respecto al mes anterior (tolerancia 1 M€; edición de 2025)";0;0;0;1000000;sí;
+"2024 · art. 45 · sep · acumulado no baja respecto al mes anterior (tolerancia 1 M€; edición de 2025)";0;0;0;1000000;sí;
+"2025 · art. 45 · oct · acumulado no baja respecto al mes anterior (tolerancia 1 M€; edición de 2025)";0;0;0;1000000;sí;
+"2024 · art. 45 · oct · acumulado no baja respecto al mes anterior (tolerancia 1 M€; edición de 2025)";0;0;0;1000000;sí;
+"2025 · art. 45 · nov · acumulado no baja respecto al mes anterior (tolerancia 1 M€; edición de 2025)";0;0;0;1000000;sí;
+"2024 · art. 45 · nov · acumulado no baja respecto al mes anterior (tolerancia 1 M€; edición de 2025)";0;0;0;1000000;sí;
+"2025 · art. 45 · dic · acumulado no baja respecto al mes anterior (tolerancia 1 M€; edición de 2025)";0;0;0;1000000;sí;
+"2024 · art. 45 · dic · acumulado no baja respecto al mes anterior (tolerancia 1 M€; edición de 2025)";0;0;0;1000000;sí;
+"2025 · art. 75 · ene · acumulado no baja respecto al mes anterior (tolerancia 1 M€; edición de 2025)";0;0;0;1000000;sí;
+"2024 · art. 75 · ene · acumulado no baja respecto al mes anterior (tolerancia 1 M€; edición de 2025)";0;0;0;1000000;sí;
+"2025 · art. 75 · feb · acumulado no baja respecto al mes anterior (tolerancia 1 M€; edición de 2025)";0;0;0;1000000;sí;
+"2024 · art. 75 · feb · acumulado no baja respecto al mes anterior (tolerancia 1 M€; edición de 2025)";0;0;0;1000000;sí;
+"2025 · art. 75 · mar · acumulado no baja respecto al mes anterior (tolerancia 1 M€; edición de 2025)";0;0;0;1000000;sí;
+"2024 · art. 75 · mar · acumulado no baja respecto al mes anterior (tolerancia 1 M€; edición de 2025)";0;0;0;1000000;sí;
+"2025 · art. 75 · abr · acumulado no baja respecto al mes anterior (tolerancia 1 M€; edición de 2025)";0;0;0;1000000;sí;
+"2024 · art. 75 · abr · acumulado no baja respecto al mes anterior (tolerancia 1 M€; edición de 2025)";0;0;0;1000000;sí;
+"2025 · art. 75 · may · acumulado no baja respecto al mes anterior (tolerancia 1 M€; edición de 2025)";0;0;0;1000000;sí;
+"2024 · art. 75 · may · acumulado no baja respecto al mes anterior (tolerancia 1 M€; edición de 2025)";0;0;0;1000000;sí;
+"2025 · art. 75 · jun · acumulado no baja respecto al mes anterior (tolerancia 1 M€; edición de 2025)";0;0;0;1000000;sí;
+"2024 · art. 75 · jun · acumulado no baja respecto al mes anterior (tolerancia 1 M€; edición de 2025)";0;0;0;1000000;sí;
+"2025 · art. 75 · jul · acumulado no baja respecto al mes anterior (tolerancia 1 M€; edición de 2025)";0;0;0;1000000;sí;
+"2024 · art. 75 · jul · acumulado no baja respecto al mes anterior (tolerancia 1 M€; edición de 2025)";0;0;0;1000000;sí;
+"2025 · art. 75 · ago · acumulado no baja respecto al mes anterior (tolerancia 1 M€; edición de 2025)";0;0;0;1000000;sí;
+"2024 · art. 75 · ago · acumulado no baja respecto al mes anterior (tolerancia 1 M€; edición de 2025)";0;0;0;1000000;sí;
+"2025 · art. 75 · sep · acumulado no baja respecto al mes anterior (tolerancia 1 M€; edición de 2025)";0;0;0;1000000;sí;
+"2024 · art. 75 · sep · acumulado no baja respecto al mes anterior (tolerancia 1 M€; edición de 2025)";0;0;0;1000000;sí;
+"2025 · art. 75 · oct · acumulado no baja respecto al mes anterior (tolerancia 1 M€; edición de 2025)";0;0;0;1000000;sí;
+"2024 · art. 75 · oct · acumulado no baja respecto al mes anterior (tolerancia 1 M€; edición de 2025)";0;0;0;1000000;sí;
+"2025 · art. 75 · nov · acumulado no baja respecto al mes anterior (tolerancia 1 M€; edición de 2025)";0;0;0;1000000;sí;
+"2024 · art. 75 · nov · acumulado no baja respecto al mes anterior (tolerancia 1 M€; edición de 2025)";0;0;0;1000000;sí;
+"2025 · art. 75 · dic · acumulado no baja respecto al mes anterior (tolerancia 1 M€; edición de 2025)";0;0;0;1000000;sí;
+"2024 · art. 75 · dic · acumulado no baja respecto al mes anterior (tolerancia 1 M€; edición de 2025)";0;0;0;1000000;sí;
+2024 · art. 45 · ene · cifra de la edición de 2024 = comparativo de 2024 de la edición de 2025;398049000;398049000;0;0;sí;las dos tablas dan miles de euros
+2024 · art. 45 · feb · cifra de la edición de 2024 = comparativo de 2024 de la edición de 2025;794547000;794547000;0;0;sí;las dos tablas dan miles de euros
+2024 · art. 45 · mar · cifra de la edición de 2024 = comparativo de 2024 de la edición de 2025;1192157000;1192157000;0;0;sí;las dos tablas dan miles de euros
+2024 · art. 45 · abr · cifra de la edición de 2024 = comparativo de 2024 de la edición de 2025;1606672000;1606672000;0;0;sí;las dos tablas dan miles de euros
+2024 · art. 45 · may · cifra de la edición de 2024 = comparativo de 2024 de la edición de 2025;2006733000;2006733000;0;0;sí;las dos tablas dan miles de euros
+2024 · art. 45 · jun · cifra de la edición de 2024 = comparativo de 2024 de la edición de 2025;2407743000;2407743000;0;0;sí;las dos tablas dan miles de euros
+2024 · art. 45 · jul · cifra de la edición de 2024 = comparativo de 2024 de la edición de 2025;12932473000;12932473000;0;0;sí;las dos tablas dan miles de euros
+2024 · art. 45 · ago · cifra de la edición de 2024 = comparativo de 2024 de la edición de 2025;13608347000;13608347000;0;0;sí;las dos tablas dan miles de euros
+2024 · art. 45 · sep · cifra de la edición de 2024 = comparativo de 2024 de la edición de 2025;16517415000;16517415000;0;0;sí;las dos tablas dan miles de euros
+2024 · art. 45 · oct · cifra de la edición de 2024 = comparativo de 2024 de la edición de 2025;17605938000;17605938000;0;0;sí;las dos tablas dan miles de euros
+2024 · art. 45 · nov · cifra de la edición de 2024 = comparativo de 2024 de la edición de 2025;19839908000;19839908000;0;0;sí;las dos tablas dan miles de euros
+2024 · art. 45 · dic · cifra de la edición de 2024 = comparativo de 2024 de la edición de 2025;33723357000;33723357000;0;0;sí;las dos tablas dan miles de euros
+2024 · art. 75 · ene · cifra de la edición de 2024 = comparativo de 2024 de la edición de 2025;0;0;0;0;sí;las dos tablas dan miles de euros
+2024 · art. 75 · feb · cifra de la edición de 2024 = comparativo de 2024 de la edición de 2025;27880000;27880000;0;0;sí;las dos tablas dan miles de euros
+2024 · art. 75 · mar · cifra de la edición de 2024 = comparativo de 2024 de la edición de 2025;27883000;27883000;0;0;sí;las dos tablas dan miles de euros
+2024 · art. 75 · abr · cifra de la edición de 2024 = comparativo de 2024 de la edición de 2025;440400000;440400000;0;0;sí;las dos tablas dan miles de euros
+2024 · art. 75 · may · cifra de la edición de 2024 = comparativo de 2024 de la edición de 2025;719196000;719196000;0;0;sí;las dos tablas dan miles de euros
+2024 · art. 75 · jun · cifra de la edición de 2024 = comparativo de 2024 de la edición de 2025;909048000;909048000;0;0;sí;las dos tablas dan miles de euros
+2024 · art. 75 · jul · cifra de la edición de 2024 = comparativo de 2024 de la edición de 2025;1068718000;1068718000;0;0;sí;las dos tablas dan miles de euros
+2024 · art. 75 · ago · cifra de la edición de 2024 = comparativo de 2024 de la edición de 2025;1453444000;1453444000;0;0;sí;las dos tablas dan miles de euros
+2024 · art. 75 · sep · cifra de la edición de 2024 = comparativo de 2024 de la edición de 2025;1871918000;1871918000;0;0;sí;las dos tablas dan miles de euros
+2024 · art. 75 · oct · cifra de la edición de 2024 = comparativo de 2024 de la edición de 2025;3170081000;3170081000;0;0;sí;las dos tablas dan miles de euros
+2024 · art. 75 · nov · cifra de la edición de 2024 = comparativo de 2024 de la edición de 2025;3702740000;3702740000;0;0;sí;las dos tablas dan miles de euros
+2024 · art. 75 · dic · cifra de la edición de 2024 = comparativo de 2024 de la edición de 2025;4528401000;4528401000;0;0;sí;las dos tablas dan miles de euros
+líneas 2024: suma de obligaciones de diciembre = suma de los grupos (45+75);38251745323,34;38251745323,34;0;2000;sí;
+líneas 2025: suma de obligaciones de diciembre = suma de los grupos (45+75);36169166694,38;36169166694,38;0;2000;sí;
+22 ministerios · gasto total de diciembre de 2024 = suma de los ministerios de datos/mensual_ministerio_mes.csv;158817551000;158817551000;0;1000;sí;
+Agricultura, Pesca y Alimentación · 2024 · transferencias a CCAA no superan el gasto total del ministerio;0;0;0;0;sí;
+Ciencia, Innovación y Universidades · 2024 · transferencias a CCAA no superan el gasto total del ministerio;0;0;0;0;sí;
+Cultura · 2024 · transferencias a CCAA no superan el gasto total del ministerio;0;0;0;0;sí;
+Defensa · 2024 · transferencias a CCAA no superan el gasto total del ministerio;0;0;0;0;sí;
+Derechos Sociales, Consumo y Agenda 2030 · 2024 · transferencias a CCAA no superan el gasto total del ministerio;0;0;0;0;sí;
+Economía, Comercio y Empresa · 2024 · transferencias a CCAA no superan el gasto total del ministerio;0;0;0;0;sí;
+Educación, Formación Profesional y Deportes · 2024 · transferencias a CCAA no superan el gasto total del ministerio;0;0;0;0;sí;
+Hacienda · 2024 · transferencias a CCAA no superan el gasto total del ministerio;0;0;0;0;sí;
+Igualdad · 2024 · transferencias a CCAA no superan el gasto total del ministerio;0;0;0;0;sí;
+Inclusión, Seguridad Social y Migraciones · 2024 · transferencias a CCAA no superan el gasto total del ministerio;0;0;0;0;sí;
+Industria y Turismo · 2024 · transferencias a CCAA no superan el gasto total del ministerio;0;0;0;0;sí;
+Juventud e Infancia · 2024 · transferencias a CCAA no superan el gasto total del ministerio;0;0;0;0;sí;
+Política Territorial y Memoria Democrática · 2024 · transferencias a CCAA no superan el gasto total del ministerio;0;0;0;0;sí;
+Sanidad · 2024 · transferencias a CCAA no superan el gasto total del ministerio;0;0;0;0;sí;
+Trabajo y Economía Social · 2024 · transferencias a CCAA no superan el gasto total del ministerio;0;0;0;0;sí;
+Transportes y Movilidad Sostenible · 2024 · transferencias a CCAA no superan el gasto total del ministerio;0;0;0;0;sí;
+Vivienda y Agenda Urbana · 2024 · transferencias a CCAA no superan el gasto total del ministerio;0;0;0;0;sí;
+Presidencia, Justicia y Relaciones con las Cortes · 2024 · transferencias a CCAA no superan el gasto total del ministerio;0;0;0;0;sí;
+Interior · 2024 · transferencias a CCAA no superan el gasto total del ministerio;0;0;0;0;sí;
+Transformación Digital y de la Función Pública · 2024 · transferencias a CCAA no superan el gasto total del ministerio;0;0;0;0;sí;
+Transición Ecológica y el Reto Demográfico · 2024 · transferencias a CCAA no superan el gasto total del ministerio;0;0;0;0;sí;
 22 ministerios · gasto total de diciembre de 2025 = suma de los ministerios de datos/mensual_ministerio_mes.csv;167485677000;167485677000;0;1000;sí;
-Agricultura, Pesca y Alimentación · transferencias a CCAA no superan el gasto total del ministerio;0;0;0;0;sí;
-Ciencia, Innovación y Universidades · transferencias a CCAA no superan el gasto total del ministerio;0;0;0;0;sí;
-Cultura · transferencias a CCAA no superan el gasto total del ministerio;0;0;0;0;sí;
-Defensa · transferencias a CCAA no superan el gasto total del ministerio;0;0;0;0;sí;
-Derechos Sociales, Consumo y Agenda 2030 · transferencias a CCAA no superan el gasto total del ministerio;0;0;0;0;sí;
-Economía, Comercio y Empresa · transferencias a CCAA no superan el gasto total del ministerio;0;0;0;0;sí;
-Educación, Formación Profesional y Deportes · transferencias a CCAA no superan el gasto total del ministerio;0;0;0;0;sí;
-Igualdad · transferencias a CCAA no superan el gasto total del ministerio;0;0;0;0;sí;
-Inclusión, Seguridad Social y Migraciones · transferencias a CCAA no superan el gasto total del ministerio;0;0;0;0;sí;
-Industria y Turismo · transferencias a CCAA no superan el gasto total del ministerio;0;0;0;0;sí;
-Juventud e Infancia · transferencias a CCAA no superan el gasto total del ministerio;0;0;0;0;sí;
-Política Territorial y Memoria Democrática · transferencias a CCAA no superan el gasto total del ministerio;0;0;0;0;sí;
-Sanidad · transferencias a CCAA no superan el gasto total del ministerio;0;0;0;0;sí;
-Trabajo y Economía Social · transferencias a CCAA no superan el gasto total del ministerio;0;0;0;0;sí;
-Transportes y Movilidad Sostenible · transferencias a CCAA no superan el gasto total del ministerio;0;0;0;0;sí;
-Vivienda y Agenda Urbana · transferencias a CCAA no superan el gasto total del ministerio;0;0;0;0;sí;
-Presidencia, Justicia y Relaciones con las Cortes · transferencias a CCAA no superan el gasto total del ministerio;0;0;0;0;sí;
-Interior · transferencias a CCAA no superan el gasto total del ministerio;0;0;0;0;sí;
-Transformación Digital y de la Función Pública · transferencias a CCAA no superan el gasto total del ministerio;0;0;0;0;sí;
-Transición Ecológica y el Reto Demográfico · transferencias a CCAA no superan el gasto total del ministerio;0;0;0;0;sí;
+Agricultura, Pesca y Alimentación · 2025 · transferencias a CCAA no superan el gasto total del ministerio;0;0;0;0;sí;
+Ciencia, Innovación y Universidades · 2025 · transferencias a CCAA no superan el gasto total del ministerio;0;0;0;0;sí;
+Cultura · 2025 · transferencias a CCAA no superan el gasto total del ministerio;0;0;0;0;sí;
+Defensa · 2025 · transferencias a CCAA no superan el gasto total del ministerio;0;0;0;0;sí;
+Derechos Sociales, Consumo y Agenda 2030 · 2025 · transferencias a CCAA no superan el gasto total del ministerio;0;0;0;0;sí;
+Economía, Comercio y Empresa · 2025 · transferencias a CCAA no superan el gasto total del ministerio;0;0;0;0;sí;
+Educación, Formación Profesional y Deportes · 2025 · transferencias a CCAA no superan el gasto total del ministerio;0;0;0;0;sí;
+Hacienda · 2025 · transferencias a CCAA no superan el gasto total del ministerio;0;0;0;0;sí;
+Igualdad · 2025 · transferencias a CCAA no superan el gasto total del ministerio;0;0;0;0;sí;
+Inclusión, Seguridad Social y Migraciones · 2025 · transferencias a CCAA no superan el gasto total del ministerio;0;0;0;0;sí;
+Industria y Turismo · 2025 · transferencias a CCAA no superan el gasto total del ministerio;0;0;0;0;sí;
+Juventud e Infancia · 2025 · transferencias a CCAA no superan el gasto total del ministerio;0;0;0;0;sí;
+Política Territorial y Memoria Democrática · 2025 · transferencias a CCAA no superan el gasto total del ministerio;0;0;0;0;sí;
+Sanidad · 2025 · transferencias a CCAA no superan el gasto total del ministerio;0;0;0;0;sí;
+Trabajo y Economía Social · 2025 · transferencias a CCAA no superan el gasto total del ministerio;0;0;0;0;sí;
+Transportes y Movilidad Sostenible · 2025 · transferencias a CCAA no superan el gasto total del ministerio;0;0;0;0;sí;
+Vivienda y Agenda Urbana · 2025 · transferencias a CCAA no superan el gasto total del ministerio;0;0;0;0;sí;
+Presidencia, Justicia y Relaciones con las Cortes · 2025 · transferencias a CCAA no superan el gasto total del ministerio;0;0;0;0;sí;
+Interior · 2025 · transferencias a CCAA no superan el gasto total del ministerio;0;0;0;0;sí;
+Transformación Digital y de la Función Pública · 2025 · transferencias a CCAA no superan el gasto total del ministerio;0;0;0;0;sí;
+Transición Ecológica y el Reto Demográfico · 2025 · transferencias a CCAA no superan el gasto total del ministerio;0;0;0;0;sí;
 2024 · art. 45 · suma de las aplicaciones de la liquidación = TOTALES (comparativo de 2024) de la tabla de la mensual de diciembre;33723351495,20;33723357000;-5504,80;10000;sí;"liquidación de 2024 (euros) frente al comparativo publicado en la edición de 2025 (miles redondeados); diferencia de menos de 8.000 €"
+2024 · art. 45 · suma de las aplicaciones de la liquidación = TOTALES de la tabla de la edición de diciembre de 2024;33723351495,20;33723357000;-5504,80;10000;sí;liquidación de 2024 (euros) frente a la edición de diciembre de 2024 (miles redondeados)
 2024 · art. 75 · suma de las aplicaciones de la liquidación = TOTALES (comparativo de 2024) de la tabla de la mensual de diciembre;4528393828,14;4528401000;-7171,86;10000;sí;"liquidación de 2024 (euros) frente al comparativo publicado en la edición de 2025 (miles redondeados); diferencia de menos de 8.000 €"
+2024 · art. 75 · suma de las aplicaciones de la liquidación = TOTALES de la tabla de la edición de diciembre de 2024;4528393828,14;4528401000;-7171,86;10000;sí;liquidación de 2024 (euros) frente a la edición de diciembre de 2024 (miles redondeados)
 2025 · 22 ministerios · serie anual = obligaciones de diciembre del calendario (45+75);6828720196,23;6828720196,23;0;1;sí;
+2024 · 22 ministerios · liquidación de 2024 = diciembre de la edición mensual de 2024 (45+75);8470786832,66;8470786832,66;-0,00;1000;sí;"la liquidación es la cifra definitiva; la edición de diciembre de 2024 puede diferir si hubo asientos posteriores"
 2025 · Agricultura, Pesca y Alimentación · serie anual = obligaciones de diciembre del calendario (45+75);241929727,01;241929727,01;0;1;sí;
+2024 · Agricultura, Pesca y Alimentación · liquidación de 2024 = diciembre de la edición mensual de 2024 (45+75);248633676,49;248633676,49;0;1000;sí;"la liquidación es la cifra definitiva; la edición de diciembre de 2024 puede diferir si hubo asientos posteriores"
 2025 · Ciencia, Innovación y Universidades · serie anual = obligaciones de diciembre del calendario (45+75);370272232,95;370272232,95;0,00;1;sí;
+2024 · Ciencia, Innovación y Universidades · liquidación de 2024 = diciembre de la edición mensual de 2024 (45+75);183580942,03;183580942,03;0;1000;sí;"la liquidación es la cifra definitiva; la edición de diciembre de 2024 puede diferir si hubo asientos posteriores"
 2025 · Cultura · serie anual = obligaciones de diciembre del calendario (45+75);13349183,07;13349183,07;0;1;sí;
+2024 · Cultura · liquidación de 2024 = diciembre de la edición mensual de 2024 (45+75);5730205,52;5730205,52;0;1000;sí;"la liquidación es la cifra definitiva; la edición de diciembre de 2024 puede diferir si hubo asientos posteriores"
 2025 · Defensa · serie anual = obligaciones de diciembre del calendario (45+75);16323308,20;16323308,20;0;1;sí;
+2024 · Defensa · liquidación de 2024 = diciembre de la edición mensual de 2024 (45+75);18882121,59;18882121,59;0;1000;sí;"la liquidación es la cifra definitiva; la edición de diciembre de 2024 puede diferir si hubo asientos posteriores"
 2025 · Derechos Sociales, Consumo y Agenda 2030 · serie anual = obligaciones de diciembre del calendario (45+75);779938815,77;779938815,77;0;1;sí;
+2024 · Derechos Sociales, Consumo y Agenda 2030 · liquidación de 2024 = diciembre de la edición mensual de 2024 (45+75);1506153333,54;1506153333,54;0,00;1000;sí;"la liquidación es la cifra definitiva; la edición de diciembre de 2024 puede diferir si hubo asientos posteriores"
 2025 · Economía, Comercio y Empresa · serie anual = obligaciones de diciembre del calendario (45+75);500000;500000;0;1;sí;
+2024 · Economía, Comercio y Empresa · liquidación de 2024 = diciembre de la edición mensual de 2024 (45+75);0;0;0;1000;sí;"la liquidación es la cifra definitiva; la edición de diciembre de 2024 puede diferir si hubo asientos posteriores"
 2025 · Educación, Formación Profesional y Deportes · serie anual = obligaciones de diciembre del calendario (45+75);1212412911,73;1212412911,73;0;1;sí;
-2025 · Igualdad · serie anual = obligaciones de diciembre del calendario (45+75);322300000;322300000;0;1;sí;
-2025 · Inclusión, Seguridad Social y Migraciones · serie anual = obligaciones de diciembre del calendario (45+75);15600;15600;0;1;sí;
-2025 · Industria y Turismo · serie anual = obligaciones de diciembre del calendario (45+75);17055186,86;17055186,86;0;1;sí;
-2025 · Juventud e Infancia · serie anual = obligaciones de diciembre del calendario (45+75);229633725;229633725;0;1;sí;
-2025 · Política Territorial y Memoria Democrática · serie anual = obligaciones de diciembre del calendario (45+75);40664375,89;40664375,89;0;1;sí;
-2025 · Sanidad · serie anual = obligaciones de diciembre del calendario (45+75);467322742,90;467322742,90;0;1;sí;
-2025 · Trabajo y Economía Social · serie anual = obligaciones de diciembre del calendario (45+75);11378473,92;11378473,92;0;1;sí;
-2025 · Transportes y Movilidad Sostenible · serie anual = obligaciones de diciembre del calendario (45+75);1521992449,95;1521992449,95;0;1;sí;
-2025 · Vivienda y Agenda Urbana · serie anual = obligaciones de diciembre del calendario (45+75);949430808,60;949430808,60;0;1;sí;
-2025 · Presidencia, Justicia y Relaciones con las Cortes · serie anual = obligaciones de diciembre del calendario (45+75);12806807,51;12806807,51;0;1;sí;
-2025 · Interior · serie anual = obligaciones de diciembre del calendario (45+75);2435000;2435000;0;1;sí;
-2025 · Transformación Digital y de la Función Pública · serie anual = obligaciones de diciembre del calendario (45+75);108468369,41;108468369,41;0;1;sí;
-2025 · Transición Ecológica y el Reto Demográfico · serie anual = obligaciones de diciembre del calendario (45+75);510490477,46;510490477,46;0,00;1;sí;
-2025 · Fondos de compensación interterritorial · serie anual = obligaciones de diciembre del calendario (45+75);457909091,83;457909091,83;0;1;sí;
+2024 · Educación, Formación Profesional y Deportes · liquidación de 2024 = diciembre de la edición mensual de 2024 (45+75);1449035119,15;1449035119,15;0;1000;sí;"la liquidación es la cifra definitiva; la edición de diciembre de 2024 puede diferir si hubo asientos posteriores"
 2025 · Hacienda · serie anual = obligaciones de diciembre del calendario (45+75);0;0;0;1;sí;
+2024 · Hacienda · liquidación de 2024 = diciembre de la edición mensual de 2024 (45+75);5848382,42;5848382,42;0;1000;sí;"la liquidación es la cifra definitiva; la edición de diciembre de 2024 puede diferir si hubo asientos posteriores"
+2025 · Igualdad · serie anual = obligaciones de diciembre del calendario (45+75);322300000;322300000;0;1;sí;
+2024 · Igualdad · liquidación de 2024 = diciembre de la edición mensual de 2024 (45+75);341344273,50;341344273,50;0;1000;sí;"la liquidación es la cifra definitiva; la edición de diciembre de 2024 puede diferir si hubo asientos posteriores"
+2025 · Inclusión, Seguridad Social y Migraciones · serie anual = obligaciones de diciembre del calendario (45+75);15600;15600;0;1;sí;
+2024 · Inclusión, Seguridad Social y Migraciones · liquidación de 2024 = diciembre de la edición mensual de 2024 (45+75);25920;25920;0;1000;sí;"la liquidación es la cifra definitiva; la edición de diciembre de 2024 puede diferir si hubo asientos posteriores"
+2025 · Industria y Turismo · serie anual = obligaciones de diciembre del calendario (45+75);17055186,86;17055186,86;0;1;sí;
+2024 · Industria y Turismo · liquidación de 2024 = diciembre de la edición mensual de 2024 (45+75);192201235,71;192201235,71;0;1000;sí;"la liquidación es la cifra definitiva; la edición de diciembre de 2024 puede diferir si hubo asientos posteriores"
+2025 · Juventud e Infancia · serie anual = obligaciones de diciembre del calendario (45+75);229633725;229633725;0;1;sí;
+2024 · Juventud e Infancia · liquidación de 2024 = diciembre de la edición mensual de 2024 (45+75);89500000;89500000;0;1000;sí;"la liquidación es la cifra definitiva; la edición de diciembre de 2024 puede diferir si hubo asientos posteriores"
+2025 · Política Territorial y Memoria Democrática · serie anual = obligaciones de diciembre del calendario (45+75);40664375,89;40664375,89;0;1;sí;
+2024 · Política Territorial y Memoria Democrática · liquidación de 2024 = diciembre de la edición mensual de 2024 (45+75);34479988,20;34479988,20;0,00;1000;sí;"la liquidación es la cifra definitiva; la edición de diciembre de 2024 puede diferir si hubo asientos posteriores"
+2025 · Sanidad · serie anual = obligaciones de diciembre del calendario (45+75);467322742,90;467322742,90;0;1;sí;
+2024 · Sanidad · liquidación de 2024 = diciembre de la edición mensual de 2024 (45+75);627130953,86;627130953,86;0,00;1000;sí;"la liquidación es la cifra definitiva; la edición de diciembre de 2024 puede diferir si hubo asientos posteriores"
+2025 · Trabajo y Economía Social · serie anual = obligaciones de diciembre del calendario (45+75);11378473,92;11378473,92;0;1;sí;
+2024 · Trabajo y Economía Social · liquidación de 2024 = diciembre de la edición mensual de 2024 (45+75);11380974,59;11380974,59;0;1000;sí;"la liquidación es la cifra definitiva; la edición de diciembre de 2024 puede diferir si hubo asientos posteriores"
+2025 · Transportes y Movilidad Sostenible · serie anual = obligaciones de diciembre del calendario (45+75);1521992449,95;1521992449,95;0;1;sí;
+2024 · Transportes y Movilidad Sostenible · liquidación de 2024 = diciembre de la edición mensual de 2024 (45+75);1789658090,56;1789658090,56;0;1000;sí;"la liquidación es la cifra definitiva; la edición de diciembre de 2024 puede diferir si hubo asientos posteriores"
+2025 · Vivienda y Agenda Urbana · serie anual = obligaciones de diciembre del calendario (45+75);949430808,60;949430808,60;0;1;sí;
+2024 · Vivienda y Agenda Urbana · liquidación de 2024 = diciembre de la edición mensual de 2024 (45+75);982764468,69;982764468,69;0;1000;sí;"la liquidación es la cifra definitiva; la edición de diciembre de 2024 puede diferir si hubo asientos posteriores"
+2025 · Presidencia, Justicia y Relaciones con las Cortes · serie anual = obligaciones de diciembre del calendario (45+75);12806807,51;12806807,51;0;1;sí;
+2024 · Presidencia, Justicia y Relaciones con las Cortes · liquidación de 2024 = diciembre de la edición mensual de 2024 (45+75);0;0;0;1000;sí;"la liquidación es la cifra definitiva; la edición de diciembre de 2024 puede diferir si hubo asientos posteriores"
+2025 · Interior · serie anual = obligaciones de diciembre del calendario (45+75);2435000;2435000;0;1;sí;
+2024 · Interior · liquidación de 2024 = diciembre de la edición mensual de 2024 (45+75);485000;485000;0;1000;sí;"la liquidación es la cifra definitiva; la edición de diciembre de 2024 puede diferir si hubo asientos posteriores"
+2025 · Transformación Digital y de la Función Pública · serie anual = obligaciones de diciembre del calendario (45+75);108468369,41;108468369,41;0;1;sí;
+2024 · Transformación Digital y de la Función Pública · liquidación de 2024 = diciembre de la edición mensual de 2024 (45+75);159711145,87;159711145,87;0;1000;sí;"la liquidación es la cifra definitiva; la edición de diciembre de 2024 puede diferir si hubo asientos posteriores"
+2025 · Transición Ecológica y el Reto Demográfico · serie anual = obligaciones de diciembre del calendario (45+75);510490477,46;510490477,46;0,00;1;sí;
+2024 · Transición Ecológica y el Reto Demográfico · liquidación de 2024 = diciembre de la edición mensual de 2024 (45+75);824241000,94;824241000,94;0;1000;sí;"la liquidación es la cifra definitiva; la edición de diciembre de 2024 puede diferir si hubo asientos posteriores"
+2025 · Fondos de compensación interterritorial · serie anual = obligaciones de diciembre del calendario (45+75);457909091,83;457909091,83;0;1;sí;
+2024 · Fondos de compensación interterritorial · liquidación de 2024 = diciembre de la edición mensual de 2024 (45+75);438445368,74;438445368,74;0;1000;sí;"la liquidación es la cifra definitiva; la edición de diciembre de 2024 puede diferir si hubo asientos posteriores"
 2025 · Otras relaciones financieras con entes territoriales · serie anual = obligaciones de diciembre del calendario (45+75);225126482,05;225126482,05;0;1;sí;
+2024 · Otras relaciones financieras con entes territoriales · liquidación de 2024 = diciembre de la edición mensual de 2024 (45+75);235552275,43;235552275,43;0;1000;sí;"la liquidación es la cifra definitiva; la edición de diciembre de 2024 puede diferir si hubo asientos posteriores"
 2025 · Sistemas de financiación de entes territoriales · serie anual = obligaciones de diciembre del calendario (45+75);28657410924,27;28657410924,27;0;1;sí;
+2024 · Sistemas de financiación de entes territoriales · liquidación de 2024 = diciembre de la edición mensual de 2024 (45+75);29106960846,51;29106960846,51;0;1000;sí;"la liquidación es la cifra definitiva; la edición de diciembre de 2024 puede diferir si hubo asientos posteriores"
